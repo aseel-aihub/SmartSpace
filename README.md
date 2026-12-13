@@ -54,17 +54,6 @@ The platform combines image analysis, personalized furniture recommendations, bu
 6. Save the design and export the shopping list.
 7. Simulate checkout and track store orders.
 
-## Run Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/aseel-aihub/SmartSpace.git
-```
-
-Open `index.html` in your browser.
-
-No backend server, API key, or package installation is required.
 
 ## Project Status
 
